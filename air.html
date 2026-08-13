@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="pods.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"/>
+</head>
+<body>
+    <div class="container">
+    <header>
+       <div class="logo">
+<img src="logo.png" alt="" class="img-logo">
+
+       </div> 
+<ul>
+    <li><a href="#Home">Home</a></li>
+    <li><a href="#Features">Features</a></li>
+    <li><a href="#Gallery">Gallery</a></li>
+    <li><a href="#Specifications">Specifications</a></li>
+</ul>
+
+
+    </header>
+<div class="content">
+<div class="content-text">
+<h1>Experience sound without limits</h1>
+<p>Powerful sound. Effortless connection. All-day comfort.
+Experience the next generation of wireless listening. </p>
+<button id="buyBtn">Buy Now</button>
+
+</div>
+<div class="content-img">
+    <img src="nik-krUVCLS84Os-unsplash-removebg-preview.png" alt="airpods" class="airpods">
+</div>
+
+
+</div>      
+</div>
+
+
+
+<section  id="Features">
+
+<h2>Features</h2>
+<div class="features-container">
+<div class="card">
+  <i class="fa-solid fa-headphones"></i>
+ <h3>Spatial Audio</h3>
+ <p>Immersive sound that surrounds you from every direction.</p>
+
+
+</div>
+<div class="card">
+  <i class="fa-solid fa-battery-full"></i>
+ <h3>30 Hours Battery</h3>
+ <p>Enjoy music all day with long-lasting battery life.</p>
+
+</div>
+<div class="card">
+ <i class="fa-solid fa-bluetooth"></i>
+ <h3>Fast Pairing</h3>
+ <p>Instant connection with all your Apple devices.</p>
+</div>
+
+
+
+
+
+</div>
+</section>
+<section  id="Gallery">
+<h2>Product gallery</h2>
+<p class="air"> Explore the AirPods from every angle.</p>
+<div class="gallery-main">
+<img src="vinoth-ragunathan-SdaaQRp6XDs-unsplash.jpg" id="mainImage"  >
+
+</div>
+<div class="gallery-image">
+
+
+<img src="auguras-pipiras-oTkAX3MAerc-unsplash.jpg"  onclick="changeImage(this.src)">
+<img src="ben-iwara-XKPHzwtrXU0-unsplash.jpg"  onclick="changeImage(this.src)" >
+<img src="miguel-angel-avila-3p5cPfbpVTc-unsplash.jpg"  onclick="changeImage(this.src)">
+<img src="insung-yoon-r8rYXthJOZw-unsplash.jpg"  onclick="changeImage(this.src)">
+</div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="Specifications">
+    <h2>Specifications</h2>
+<p class="p-pods">Everything you need to know about your AirPods</p>
+<div class="specifications-container">
+
+
+    <div class="specifications-item">
+<span>connectivity</span>
+<strong>bluetooth</strong>
+    </div>
+
+
+    <div class="specifications-item">
+<span>battery life</span>
+<strong>up to 30 hours</strong>
+    </div>
+
+    <div class="specifications-item">
+<span>charging</span>
+<strong>usb-c</strong>
+    </div>
+
+   <div class="specifications-item">
+<span>Compatibility</span>
+<strong>Apple Devices</strong>
+    </div>
+
+
+    <div class="specifications-item">
+<span>Design</span>
+<strong>Lightweight</strong>
+    </div>
+        <div class="specifications-item">
+<span>Audio</span>
+<strong>Spatial Audio</strong>
+    </div>
+
+</div>
+
+
+
+
+</section>
+
+<div id="buySection" class="buy-section">
+
+    <div class="buy-box">
+
+        <h2>Order Your AirPods</h2>
+
+        <p>Complete your information to place your order.</p>
+
+        <input type="text" id="fullName" placeholder="Full Name">
+
+        <input type="tel"  id="phone" placeholder="Phone Number">
+
+        <input type="email" id="email"  placeholder="Email Address (Optional)">
+
+        <select id="wilaya">
+            <option value="">Select Wilaya</option>
+            <option>Algiers</option>
+            <option>Oran</option>
+            <option>Constantine</option>
+            <option>Blida</option>
+            <option>Setif</option>
+            <option>Other</option>
+        </select>
+
+        <input type="text" id="city" placeholder="Commune / City">
+
+        <input type="text" id="address" placeholder="Delivery Address">
+
+        <div class="quantity">
+
+            <label>Quantity</label>
+
+            <div class="quantity-control">
+
+                <button type="button" id="minusBtn">−</button>
+
+                <span id="quantity">1</span>
+
+                <button type="button" id="plusBtn">+</button>
+
+            </div>
+
+        </div>
+
+        <div class="payment">
+
+            <p>Payment Method</p>
+
+            <label>
+                <input type="radio" name="payment" value="cash">
+                Cash on Delivery
+            </label>
+
+            <label>
+                <input type="radio" name="payment" value="online">
+                Online Payment
+            </label>
+
+        </div>
+
+        <button class="confirm-btn" id="confirmBtn">
+            Confirm Order
+        </button>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+<div class="content-footer">
+   <div class="footer-brand">
+            <img src="logo.png" alt="Apple Logo">
+            <h3>AirPods</h3>
+            <p>Experience sound without limits</p>
+        </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 AirPods. All rights reserved</p>
+    </div>
+
+
+
+
+</div>
+
+
+</footer>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+
+function changeImage(imageSrc) {
+    document.getElementById("mainImage").src = imageSrc;
+}
+
+
+
+const buyBtn = document.getElementById("buyBtn");
+const buySection = document.getElementById("buySection");
+
+buyBtn.addEventListener("click", function() {
+    buySection.style.display = "flex";
+});
+
+buySection.addEventListener("click", function(event) {
+    if (event.target === buySection) {
+        buySection.style.display = "none";
+    }
+});
+const minusBtn = document.getElementById("minusBtn");
+const plusBtn = document.getElementById("plusBtn");
+const quantity = document.getElementById("quantity");
+
+let quantityValue = 1;
+
+plusBtn.addEventListener("click", function() {
+    quantityValue++;
+    quantity.textContent = quantityValue;
+});
+
+minusBtn.addEventListener("click", function() {
+    if (quantityValue > 1) {
+        quantityValue--;
+        quantity.textContent = quantityValue;
+    }
+});
+const confirmBtn = document.getElementById("confirmBtn");
+
+confirmBtn.addEventListener("click", function() {
+
+    const fullName = document.getElementById("fullName").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const wilaya = document.getElementById("wilaya").value;
+    const city = document.getElementById("city").value.trim();
+    const address = document.getElementById("address").value.trim();
+
+    const payment = document.querySelector(
+        'input[name="payment"]:checked'
+    );
+
+    if (
+        fullName === "" ||
+        phone === "" ||
+        wilaya === "" ||
+        city === "" ||
+        address === ""
+    ) {
+        alert("Please complete all required information.");
+        return;
+    }
+
+    if (!payment) {
+        alert("Please select a payment method.");
+        return;
+    }
+
+    alert("Order confirmed successfully!");
+
+});
+
+
+
+</script>
+
+</body>
+</html>
